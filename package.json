@@ -11,20 +11,12 @@
   "dependencies": {
     "@react-three/drei": "^9.114.3",
     "@react-three/fiber": "^8.17.10",
-<<<<<<< HEAD
-=======
-    "@vercel/blob": "^2.0.0",
->>>>>>> facb24a (Initial commit)
     "clsx": "^2.1.1",
     "framer-motion": "^11.11.17",
     "lucide-react": "^0.454.0",
     "next": "14.2.35",
     "react": "^18.3.1",
     "react-dom": "^18.3.1",
-<<<<<<< HEAD
-=======
-    "resend": "^4.0.1",
->>>>>>> facb24a (Initial commit)
     "three": "^0.169.0"
   },
   "devDependencies": {
