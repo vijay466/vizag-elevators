@@ -1,0 +1,94 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+html {
+  scroll-behavior: smooth;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.001ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.001ms !important;
+    scroll-behavior: auto !important;
+  }
+}
+
+body {
+  background: #050505;
+  color: #f4f1e9;
+}
+
+::selection {
+  background: #c9a227;
+  color: #050505;
+}
+
+/* Vertical shaft rail used across pages as the structural / navigational spine */
+.rail {
+  position: relative;
+}
+.rail::before {
+  content: "";
+  position: absolute;
+  left: 0;
+  top: 0;
+  bottom: 0;
+  width: 1px;
+  background: linear-gradient(180deg, transparent, #1e2530 10%, #1e2530 90%, transparent);
+}
+
+.eyebrow {
+  font-family: var(--font-mono);
+  letter-spacing: 0.35em;
+  text-transform: uppercase;
+  font-size: 0.7rem;
+  color: #c9a227;
+}
+
+.btn-primary {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.5rem;
+  padding: 0.85rem 1.75rem;
+  background: #c9a227;
+  color: #050505;
+  font-weight: 600;
+  letter-spacing: 0.02em;
+  transition: background-color 0.25s ease, transform 0.25s ease;
+}
+.btn-primary:hover {
+  background: #e4c466;
+  transform: translateY(-1px);
+}
+
+.btn-outline {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.5rem;
+  padding: 0.85rem 1.75rem;
+  border: 1px solid #5c6472;
+  color: #f4f1e9;
+  transition: border-color 0.25s ease, color 0.25s ease;
+}
+.btn-outline:hover {
+  border-color: #c9a227;
+  color: #c9a227;
+}
+
+.focus-ring:focus-visible {
+  outline: 2px solid #33d6ff;
+  outline-offset: 3px;
+}
+
+/* subtle brushed-steel texture panel */
+.panel-brushed {
+  background: linear-gradient(180deg, #0b0e14 0%, #111827 100%);
+  border: 1px solid #1e2530;
+}
